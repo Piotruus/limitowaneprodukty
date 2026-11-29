@@ -1,0 +1,14 @@
+name: PetSwap
+main: pl.petswap.PetSwapPlugin
+version: '1.0'
+api-version: '1.20'
+description: Co 6 godzin zamienia limitowane pety (slot 0) miedzy stronami skrzyni getCase
+commands:
+  petswap:
+    description: Zarzadzanie zamiana limitowanych petow
+    usage: /petswap <now|status|reload>
+    permission: petswap.admin
+permissions:
+  petswap.admin:
+    description: Dostep do /petswap
+    default: op
